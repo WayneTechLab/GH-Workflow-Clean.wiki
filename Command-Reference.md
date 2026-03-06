@@ -26,6 +26,8 @@
   Shows intended actions without deleting anything.
 - `--no-color`
   Disables colored terminal output.
+- `--version`
+  Prints the current CLI version.
 
 ## Common Examples
 

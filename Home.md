@@ -28,6 +28,12 @@ chmod +x gh-actions-cleanup install-gh-actions-cleanup.sh
 gh-actions-cleanup
 ```
 
+By default, the installer:
+
+- installs the CLI command into a writable bin directory
+- installs `GH Workflow Clean.app` into `~/Applications`
+- generates the app icon locally during install
+
 Full cleanup:
 
 ```bash
@@ -40,12 +46,18 @@ Safe preview first:
 gh-actions-cleanup --repo OWNER/REPO --all --dry-run --yes
 ```
 
+App launch:
+
+- open `GH Workflow Clean.app` from Finder, Spotlight, or Launchpad
+- the app opens Terminal and runs the interactive CLI
+
 ## Notes
 
 - The CLI uses the selected active GitHub account on the selected host.
 - If multiple accounts are authenticated on one host, it can switch using `gh auth switch`.
 - The token in use needs repository and workflow access to delete Actions resources.
 - `--dry-run` is the safest way to confirm intended changes before deleting anything.
+- The macOS app uses Terminal and may request automation permission the first time it launches.
 
 ## Official Links
 

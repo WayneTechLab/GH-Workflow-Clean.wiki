@@ -15,13 +15,33 @@ chmod +x gh-actions-cleanup install-gh-actions-cleanup.sh
 ./install-gh-actions-cleanup.sh
 ```
 
+By default, the installer:
+
+- installs the terminal command into a writable bin directory
+- installs a macOS app bundle into `~/Applications`
+- generates the app icon locally during install
+
+The installer is intended for macOS and will stop if you run it on another platform.
+
 If the installer uses `~/.local/bin` and that path is not already in your shell `PATH`, add the export line printed by the installer into `~/.zshrc`, then open a new terminal.
+
+Install only one target if needed:
+
+```bash
+./install-gh-actions-cleanup.sh --cli-only
+./install-gh-actions-cleanup.sh --app-only
+```
 
 ## Interactive Use
 
 ```bash
 gh-actions-cleanup
 ```
+
+App launch:
+
+- open `GH Workflow Clean.app` from Finder, Spotlight, or Launchpad
+- the app opens Terminal and starts the interactive CLI
 
 The CLI can prompt for:
 
@@ -75,3 +95,4 @@ gh-actions-cleanup --repo OWNER/REPO --delete-caches --yes
 - If multiple accounts are authenticated on one host, the CLI can switch with `gh auth switch`.
 - The token in use needs repository and workflow access to delete Actions resources.
 - `--dry-run` is the safest way to verify intended changes before deleting Actions data.
+- The macOS app uses Terminal for the interactive session and may ask for automation permission the first time it launches.
