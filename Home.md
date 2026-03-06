@@ -1,23 +1,26 @@
-# GH-Workflow-Clean Wiki
+# GH-Workflow-Clean
 
-`GH-Workflow-Clean` is a macOS terminal CLI for shutting down and cleaning up GitHub Actions usage across repositories.
+`gh-actions-cleanup` is a macOS terminal CLI for shutting down and cleaning up GitHub Actions usage across repositories.
 
 ## What It Does
 
+- selects the GitHub host and authenticated account to use
+- selects the target repository
 - disables GitHub Actions workflows
 - deletes workflow runs
 - deletes Actions artifacts
 - deletes Actions caches
-- supports interactive account, host, and repo selection
 
 ## Quick Links
 
 - [Installation and Usage](Installation-and-Usage)
+- [Command Reference](Command-Reference)
 - [Safety and License](Safety-and-License)
+- [FAQ](FAQ)
 
 ## Quick Start
 
-From the local project folder:
+From the project folder:
 
 ```bash
 chmod +x gh-actions-cleanup install-gh-actions-cleanup.sh
@@ -25,22 +28,29 @@ chmod +x gh-actions-cleanup install-gh-actions-cleanup.sh
 gh-actions-cleanup
 ```
 
-Full cleanup against a repo:
+Full cleanup:
 
 ```bash
-gh-actions-cleanup --repo WayneTechLab/networkschat --all --yes
+gh-actions-cleanup --repo OWNER/REPO --all --yes
 ```
 
 Safe preview first:
 
 ```bash
-gh-actions-cleanup --repo WayneTechLab/networkschat --all --dry-run --yes
+gh-actions-cleanup --repo OWNER/REPO --all --dry-run --yes
 ```
+
+## Notes
+
+- The CLI uses the selected active GitHub account on the selected host.
+- If multiple accounts are authenticated on one host, it can switch using `gh auth switch`.
+- The token in use needs repository and workflow access to delete Actions resources.
+- `--dry-run` is the safest way to confirm intended changes before deleting anything.
 
 ## Official Links
 
 - Wayne Tech Lab LLC: [WayneTechLab.com](https://WayneTechLab.com)
-- Creator portfolio: [Networks.CHAT](https://Networks.CHAT)
+- Public portfolio: [Networks.CHAT](https://Networks.CHAT)
 
 ## Creator Note
 

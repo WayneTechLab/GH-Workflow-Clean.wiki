@@ -1,0 +1,72 @@
+# Command Reference
+
+## Primary Flags
+
+- `--host HOST`
+  Selects the GitHub host, for example `github.com`.
+- `--account USER`
+  Selects the authenticated GitHub account to use on the selected host.
+- `--repo OWNER/REPO`
+  Targets a repository by owner and repository name.
+- `--repo HOST/OWNER/REPO`
+  Targets a repository with an explicit host.
+- `--disable-workflows`
+  Disables all workflows in the target repository.
+- `--delete-runs`
+  Deletes workflow runs in the target repository.
+- `--delete-artifacts`
+  Deletes Actions artifacts in the target repository.
+- `--delete-caches`
+  Deletes Actions caches in the target repository.
+- `--all`
+  Runs the full cleanup flow.
+- `--yes`
+  Skips the final confirmation prompt.
+- `--dry-run`
+  Shows intended actions without deleting anything.
+- `--no-color`
+  Disables colored terminal output.
+
+## Common Examples
+
+Interactive mode:
+
+```bash
+gh-actions-cleanup
+```
+
+Full cleanup:
+
+```bash
+gh-actions-cleanup --repo OWNER/REPO --all --yes
+```
+
+Target a specific host and account:
+
+```bash
+gh-actions-cleanup --host github.com --account USERNAME --repo OWNER/REPO --all --yes
+```
+
+Dry run:
+
+```bash
+gh-actions-cleanup --repo OWNER/REPO --all --dry-run --yes
+```
+
+Runs only:
+
+```bash
+gh-actions-cleanup --repo OWNER/REPO --delete-runs --yes
+```
+
+Artifacts only:
+
+```bash
+gh-actions-cleanup --repo OWNER/REPO --delete-artifacts --yes
+```
+
+Caches only:
+
+```bash
+gh-actions-cleanup --repo OWNER/REPO --delete-caches --yes
+```

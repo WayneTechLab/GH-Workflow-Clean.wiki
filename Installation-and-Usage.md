@@ -36,35 +36,42 @@ The CLI can prompt for:
 Full cleanup:
 
 ```bash
-gh-actions-cleanup --repo WayneTechLab/networkschat --all --yes
+gh-actions-cleanup --repo OWNER/REPO --all --yes
 ```
 
 Dry run:
 
 ```bash
-gh-actions-cleanup --repo WayneTechLab/networkschat --all --dry-run --yes
+gh-actions-cleanup --repo OWNER/REPO --all --dry-run --yes
 ```
 
 Disable workflows only:
 
 ```bash
-gh-actions-cleanup --repo WayneTechLab/networkschat --disable-workflows --yes
+gh-actions-cleanup --repo OWNER/REPO --disable-workflows --yes
 ```
 
 Delete workflow runs only:
 
 ```bash
-gh-actions-cleanup --repo WayneTechLab/networkschat --delete-runs --yes
+gh-actions-cleanup --repo OWNER/REPO --delete-runs --yes
+```
+
+Delete artifacts only:
+
+```bash
+gh-actions-cleanup --repo OWNER/REPO --delete-artifacts --yes
 ```
 
 Delete caches only:
 
 ```bash
-gh-actions-cleanup --repo WayneTechLab/networkschat --delete-caches --yes
+gh-actions-cleanup --repo OWNER/REPO --delete-caches --yes
 ```
 
 ## Notes
 
 - The command uses the selected active GitHub account on the selected host.
 - If multiple accounts are authenticated on one host, the CLI can switch with `gh auth switch`.
+- The token in use needs repository and workflow access to delete Actions resources.
 - `--dry-run` is the safest way to verify intended changes before deleting Actions data.

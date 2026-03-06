@@ -2,7 +2,9 @@
 
 - [Home](Home)
 - [Installation and Usage](Installation-and-Usage)
+- [Command Reference](Command-Reference)
 - [Safety and License](Safety-and-License)
+- [FAQ](FAQ)
 
 ## Links
 
