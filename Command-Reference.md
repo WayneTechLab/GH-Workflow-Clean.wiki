@@ -49,6 +49,12 @@ One-line install:
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/WayneTechLab/GH-Workflow-Clean/main/install.sh)"
 ```
 
+Native GUI app:
+
+- open `GH Workflow Clean.app`
+- configure host, account, repo/URL, and cleanup actions in the window
+- run the same bundled CLI engine from the GUI
+
 Full cleanup:
 
 ```bash

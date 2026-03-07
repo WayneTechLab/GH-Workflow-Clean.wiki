@@ -5,6 +5,7 @@
 - macOS terminal
 - GitHub CLI (`gh`)
 - a GitHub account authenticated with `gh auth login`
+- Xcode or Command Line Tools if you want the native GUI app built locally from source
 
 ## One-Line Install
 
@@ -21,6 +22,12 @@ gh auth login -h github.com
 gh-actions-cleanup
 ```
 
+Installer behavior:
+
+- the CLI installs everywhere GitHub CLI is available
+- the native GUI app is built automatically when the local Mac has a Swift toolchain
+- if Swift is missing, the installer falls back to CLI-only and tells you how to add the GUI later
+
 ## Install
 
 From the project folder:
@@ -33,7 +40,8 @@ chmod +x gh-actions-cleanup install-gh-actions-cleanup.sh
 By default, the installer:
 
 - installs the terminal command into a writable bin directory
-- installs a macOS app bundle into `~/Applications`
+- installs a native macOS app bundle into `~/Applications`
+- compiles the GUI locally with Swift when the toolchain is available
 - generates the app icon locally during install
 - keeps GitHub authentication in the user's existing `gh` keychain session
 
@@ -57,7 +65,7 @@ gh-actions-cleanup
 App launch:
 
 - open `GH Workflow Clean.app` from Finder, Spotlight, or Launchpad
-- the app opens Terminal and starts the W.T.L. guided menu
+- the native app opens a real macOS window
 
 The guided flow can prompt for:
 
@@ -65,6 +73,13 @@ The guided flow can prompt for:
 - authenticated account
 - repository target as `OWNER/REPO`, `HOST/OWNER/REPO`, or full GitHub URL
 - cleanup actions
+
+The GUI also gives you:
+
+- a host picker and account picker
+- a repo/URL field
+- toggles for full cleanup, runs, workflows, artifacts, caches, and dry-run
+- a live output panel backed by the bundled CLI
 
 ## Common Commands
 
@@ -129,6 +144,7 @@ gh-actions-cleanup --repo OWNER/REPO --delete-caches --yes
 
 - Users must authenticate first with `gh auth login -h <host>`.
 - The command uses the selected active GitHub account on the selected host.
+- The GUI uses the same `gh` login state and the same bundled CLI engine.
 - If multiple accounts are authenticated on one host, the CLI can switch with `gh auth switch` and restore the prior active account when the session ends.
 - The tool does not embed, print, or save GitHub tokens.
 - The token in use needs repository and workflow access to delete Actions resources.
@@ -136,4 +152,4 @@ gh-actions-cleanup --repo OWNER/REPO --delete-caches --yes
 - If the active token is invalid or the GitHub API core rate limit is exhausted, the CLI stops early and tells you what to fix before cleanup starts.
 - The tool stores only the last host, account, and repo in `~/Library/Application Support/GH Workflow Clean/last-session.env`.
 - `--dry-run` is the safest way to verify intended changes before deleting Actions data.
-- The macOS app uses Terminal for the interactive session and may ask for automation permission the first time it launches.
+- The native GUI app currently targets macOS 12 or newer.
