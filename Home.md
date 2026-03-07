@@ -5,7 +5,7 @@
 - a native macOS GUI app
 - the original CLI engine
 
-Current release: `0.0.5`
+Current release: `0.0.6`
 
 ## What It Does
 
@@ -38,10 +38,12 @@ gh-actions-cleanup
 
 Installer behavior:
 
+- the bootstrap installer resolves the latest tagged release before downloading
 - the CLI installs everywhere GitHub CLI is available
 - the native GUI app is built automatically when the local Mac has a Swift toolchain
 - if Swift is missing, the installer falls back to CLI-only and tells you how to add the GUI later
 - when possible, the native app installs into `/Applications`; otherwise it falls back to `~/Applications`
+- older app and CLI copies are removed first so upgrades are clean
 
 Full cleanup:
 
