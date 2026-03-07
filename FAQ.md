@@ -4,6 +4,10 @@
 
 No. The tool can use whichever authenticated account is active for the selected host, and it can switch accounts when needed.
 
+## Where did the GitHub auth controls go in the GUI?
+
+They now live on the dedicated `Settings` page. Quick `Refresh`, `Login`, `Logout`, and `Settings` actions also stay available in the lower status bar.
+
 ## Does this only work for one repository?
 
 No. The GUI can load many repositories, let you check one, many, or all, and then run cleanup sequentially.

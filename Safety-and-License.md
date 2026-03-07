@@ -29,12 +29,13 @@ Core terms include:
 
 ## Secret Handling
 
-Review summary for `0.2.1`:
+Review summary for `0.2.7`:
 
 - no hardcoded GitHub tokens or API keys were found in tracked files
 - no matching token or private key patterns were found in git history
 - the product stores only the last host, account, and repo for convenience
 - the native app redacts common token and key patterns from the live log panel
+- the app keeps full GitHub auth controls on a dedicated `Settings` page instead of the main cleanup workspace
 
 See also:
 

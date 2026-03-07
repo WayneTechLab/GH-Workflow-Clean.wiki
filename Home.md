@@ -14,7 +14,7 @@ Provided by Wayne Tech Lab LLC
 [www.WayneTechLab.com](https://www.WayneTechLab.com)
 
 Repository slug: `GH-Workflow-Clean`  
-Current release: `0.2.1`
+Current release: `0.2.7`
 
 ## Warning
 
@@ -54,6 +54,8 @@ open "/Applications/GH Workflow Clean.app"
 - deletes artifacts
 - deletes caches
 - keeps the CLI as the cleanup engine under the native GUI
+- keeps quick auth controls in the lower status bar
+- moves full host/account/session controls into a dedicated `Settings` page
 - stores only the last host, account, and repo, without storing tokens
 - redacts common token and key patterns from the native app log panel
 
@@ -63,6 +65,9 @@ open "/Applications/GH Workflow Clean.app"
 - responsive single-shell layout
 - ultrawide and 4K aware launch sizing
 - compact layout support for smaller windows
+- a cleaner `Control Center` with auth moved off the home workspace
+- a dedicated `Settings` page for GitHub session management
+- a lower status bar with refresh, login, logout, and direct settings access
 - every-launch warning and Terms of Service acceptance screen
 - safety arm switch before destructive cleanup
 - bundled help, security, and project info files inside the app
@@ -76,3 +81,4 @@ open "/Applications/GH Workflow Clean.app"
 - [Safety and License](Safety-and-License)
 - [Terms of Service](Terms-of-Service)
 - [FAQ](FAQ)
+- [Repo Changelog](https://github.com/WayneTechLab/GH-Workflow-Clean/blob/main/CHANGELOG.md)

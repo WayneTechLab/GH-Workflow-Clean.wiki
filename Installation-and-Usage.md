@@ -46,6 +46,8 @@ Installer behavior:
 - bundles help files, security notes, brand docs, and project info into the app
 - uses the existing `gh` keychain session instead of storing tokens
 - redacts common token and key patterns from the native app log panel
+- keeps quick auth actions in the lower status bar
+- moves full GitHub host/account controls to a dedicated `Settings` page
 
 ## CLI Use
 
@@ -74,8 +76,9 @@ The native app includes:
 - a responsive SwiftUI single-shell dashboard
 - ultrawide, desktop, compact, and narrow layouts
 - repository list loading with search, checkmarks, and select-all
-- visible GitHub account state
-- logout action for the selected account
+- a cleaner `Control Center` without a separate auth widget
+- a dedicated `Settings` page for GitHub host, account, login, logout, and session controls
+- a lower status bar with `Refresh`, `Login` or `Re-Login`, `Logout`, and direct `Settings` access
 - live output console
 - safety arm switch before destructive actions run
 - an every-launch warning and Terms of Service acceptance screen

@@ -18,7 +18,7 @@ Provided by Wayne Tech Lab LLC
 - Repo name: `GH-Workflow-Clean`
 - Repo URL: [https://github.com/WayneTechLab/GH-Workflow-Clean](https://github.com/WayneTechLab/GH-Workflow-Clean)
 - Wiki URL: [https://github.com/WayneTechLab/GH-Workflow-Clean/wiki](https://github.com/WayneTechLab/GH-Workflow-Clean/wiki)
-- Latest release: `0.2.1`
+- Latest release: `0.2.7`
 
 ## Public Install
 
@@ -56,6 +56,8 @@ Fallback path when `/Applications` is not writable:
 - cache deletion
 - dry-run preview mode
 - native SwiftUI macOS GUI backed by the CLI engine
+- dedicated `Settings` page for GitHub host/account/session control
+- lower status bar with quick auth and status actions
 - bundled brand artwork and help files inside the app
 
 ## Documentation
@@ -65,3 +67,4 @@ Fallback path when `/Applications` is not writable:
 - [Security Review](Security-Review)
 - [Safety and License](Safety-and-License)
 - [Terms of Service](Terms-of-Service)
+- [Repo Changelog](https://github.com/WayneTechLab/GH-Workflow-Clean/blob/main/CHANGELOG.md)

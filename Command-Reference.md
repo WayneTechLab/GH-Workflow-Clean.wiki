@@ -52,7 +52,9 @@ One-line install:
 Native GUI app:
 
 - open `GH Workflow Clean.app`
-- configure host, account, repo/URL, and cleanup actions in the window
+- use the lower status bar for `Refresh`, `Login`, `Logout`, and direct `Settings` access
+- configure host and account on the `Settings` page
+- configure repo/URL targets and cleanup actions in `Control Center`
 - run the same bundled CLI engine from the GUI
 
 Full cleanup:
