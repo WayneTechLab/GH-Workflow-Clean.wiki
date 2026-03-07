@@ -1,0 +1,59 @@
+# Security Review
+
+## Review Scope
+
+Security review completed for release `0.1.1`.
+
+Reviewed areas:
+
+- tracked repository files
+- git history
+- CLI auth and session handling
+- installer behavior
+- native app logging behavior
+- local persistence paths
+
+## Findings
+
+- no hardcoded GitHub tokens were found in tracked files
+- no API keys or private key material were found in tracked files
+- no matching secret/key patterns were found in git history
+- no code path was found that intentionally stores GitHub auth secrets to disk
+
+## Data Handling
+
+The product stores only convenience session data:
+
+- GitHub host
+- GitHub account name
+- repository target
+
+Current path:
+
+```bash
+~/Library/Application Support/GitHub Action Clean-Up Tool/last-session.env
+```
+
+Legacy compatibility path:
+
+```bash
+~/Library/Application Support/GH Workflow Clean/last-session.env
+```
+
+## Hardening Added In 0.1.1
+
+- the native app redacts common token and key patterns from the live log panel before display
+- repo and release docs were updated to reflect the review outcome
+- security notes were documented for users and maintainers
+
+## Residual Risk
+
+- the product depends on the user’s existing `gh` authentication state
+- non-secret account and host information can still appear in normal CLI output
+- destructive cleanup remains the main product risk, not secret persistence
+
+## Related Pages
+
+- [Project Info](Project-Info)
+- [Safety and License](Safety-and-License)
+- [Terms of Service](Terms-of-Service)

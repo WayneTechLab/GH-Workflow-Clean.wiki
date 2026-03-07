@@ -36,6 +36,10 @@ Review summary for `0.1.1`:
 - the product stores only the last host, account, and repo for convenience
 - the native app redacts common token and key patterns from the live log panel
 
+See also:
+
+- [Security Review](Security-Review)
+
 ## Warranty Disclaimer
 
 This software is provided as-is, without warranties or guarantees of any kind, express or implied.
