@@ -10,6 +10,8 @@
   Targets a repository by owner and repository name.
 - `--repo HOST/OWNER/REPO`
   Targets a repository with an explicit host.
+- `--repo https://HOST/OWNER/REPO`
+  Targets a repository by pasting the full GitHub repo URL.
 - `--disable-workflows`
   Disables all workflows in the target repository.
 - `--delete-runs`
@@ -41,6 +43,12 @@ Interactive mode:
 gh-actions-cleanup
 ```
 
+One-line install:
+
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/WayneTechLab/GH-Workflow-Clean/main/install.sh)"
+```
+
 Full cleanup:
 
 ```bash
@@ -57,6 +65,14 @@ Dry run:
 
 ```bash
 gh-actions-cleanup --repo OWNER/REPO --all --dry-run --yes
+```
+
+Custom host or full repo URL:
+
+```bash
+gh-actions-cleanup --host github.example.com --repo OWNER/REPO --all --yes
+gh-actions-cleanup --repo https://github.example.com/OWNER/REPO --all --yes
+gh-actions-cleanup --repo github.example.com/OWNER/REPO --all --yes
 ```
 
 Runs only:
