@@ -46,6 +46,12 @@ Safe preview first:
 gh-actions-cleanup --repo OWNER/REPO --all --dry-run --yes
 ```
 
+Target one leftover run series:
+
+```bash
+gh-actions-cleanup --repo OWNER/REPO --delete-runs --run-filter "Sync Google Analytics Data" --yes
+```
+
 App launch:
 
 - open `GH Workflow Clean.app` from Finder, Spotlight, or Launchpad
@@ -56,6 +62,7 @@ App launch:
 - The CLI uses the selected active GitHub account on the selected host.
 - If multiple accounts are authenticated on one host, it can switch using `gh auth switch`.
 - The token in use needs repository and workflow access to delete Actions resources.
+- If the active token is invalid or the GitHub API core rate limit is exhausted, the CLI stops before cleanup and shows the next command to run.
 - `--dry-run` is the safest way to confirm intended changes before deleting anything.
 - The macOS app uses Terminal and may request automation permission the first time it launches.
 

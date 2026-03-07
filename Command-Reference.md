@@ -14,6 +14,8 @@
   Disables all workflows in the target repository.
 - `--delete-runs`
   Deletes workflow runs in the target repository.
+- `--run-filter TEXT`
+  Deletes only workflow runs whose name, title, or path contains `TEXT`.
 - `--delete-artifacts`
   Deletes Actions artifacts in the target repository.
 - `--delete-caches`
@@ -59,6 +61,12 @@ Runs only:
 
 ```bash
 gh-actions-cleanup --repo OWNER/REPO --delete-runs --yes
+```
+
+Runs only for one workflow series:
+
+```bash
+gh-actions-cleanup --repo OWNER/REPO --delete-runs --run-filter "Sync Google Analytics Data" --yes
 ```
 
 Artifacts only:
