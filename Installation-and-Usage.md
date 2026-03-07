@@ -27,6 +27,7 @@ Installer behavior:
 - the CLI installs everywhere GitHub CLI is available
 - the native GUI app is built automatically when the local Mac has a Swift toolchain
 - if Swift is missing, the installer falls back to CLI-only and tells you how to add the GUI later
+- when possible, the native app installs into `/Applications`; otherwise it falls back to `~/Applications`
 
 ## Install
 
@@ -44,6 +45,8 @@ By default, the installer:
 - compiles the GUI locally with Swift when the toolchain is available
 - generates the app icon locally during install
 - keeps GitHub authentication in the user's existing `gh` keychain session
+
+The installer prefers `/Applications` when that location is writable.
 
 The installer is intended for macOS and will stop if you run it on another platform.
 

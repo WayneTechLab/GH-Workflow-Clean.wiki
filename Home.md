@@ -5,7 +5,7 @@
 - a native macOS GUI app
 - the original CLI engine
 
-Current release: `0.0.2`
+Current release: `0.0.3`
 
 ## What It Does
 
@@ -41,6 +41,7 @@ Installer behavior:
 - the CLI installs everywhere GitHub CLI is available
 - the native GUI app is built automatically when the local Mac has a Swift toolchain
 - if Swift is missing, the installer falls back to CLI-only and tells you how to add the GUI later
+- when possible, the native app installs into `/Applications`; otherwise it falls back to `~/Applications`
 
 Full cleanup:
 
