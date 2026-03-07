@@ -2,7 +2,7 @@
 
 ## Review Scope
 
-Security review completed for release `0.2.0`.
+Security review completed for release `0.2.1`.
 
 Reviewed areas:
 
@@ -40,7 +40,7 @@ Legacy compatibility path:
 ~/Library/Application Support/GitHub Action Clean-Up Tool/last-session.env
 ```
 
-## Hardening Added In 0.2.0
+## Hardening Added In 0.2.1
 
 - the native app redacts common token and key patterns from the live log panel before display
 - repo, wiki, and release docs were updated to reflect the review outcome

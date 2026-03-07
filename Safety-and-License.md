@@ -29,7 +29,7 @@ Core terms include:
 
 ## Secret Handling
 
-Review summary for `0.2.0`:
+Review summary for `0.2.1`:
 
 - no hardcoded GitHub tokens or API keys were found in tracked files
 - no matching token or private key patterns were found in git history

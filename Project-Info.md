@@ -18,7 +18,7 @@ Provided by Wayne Tech Lab LLC
 - Repo name: `GH-Workflow-Clean`
 - Repo URL: [https://github.com/WayneTechLab/GH-Workflow-Clean](https://github.com/WayneTechLab/GH-Workflow-Clean)
 - Wiki URL: [https://github.com/WayneTechLab/GH-Workflow-Clean/wiki](https://github.com/WayneTechLab/GH-Workflow-Clean/wiki)
-- Latest release: `0.2.0`
+- Latest release: `0.2.1`
 
 ## Public Install
 
