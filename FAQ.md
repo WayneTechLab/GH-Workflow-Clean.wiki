@@ -2,11 +2,15 @@
 
 ## Does this only work for one GitHub account?
 
-No. It can prompt for the authenticated account to use, and it can switch accounts on the selected host with `gh auth switch`.
+No. The tool can use whichever authenticated account is active for the selected host, and it can switch accounts when needed.
 
 ## Does this only work for one repository?
 
-No. The CLI is generic. You can point it at any repository you can access with the selected GitHub account.
+No. The GUI can load many repositories, let you check one, many, or all, and then run cleanup sequentially.
+
+## Does the app warn me before cleanup?
+
+Yes. The app shows an every-launch warning and Terms of Service acceptance screen, and the dashboard still requires the destructive cleanup safety arm switch before execution.
 
 ## What should I run first?
 
@@ -16,21 +20,10 @@ Start with:
 gh-actions-cleanup --repo OWNER/REPO --all --dry-run --yes
 ```
 
-That lets you confirm what would be touched before deleting anything.
-
-## What gets deleted?
-
-Depending on the flags you choose, the CLI can affect:
-
-- workflow runs
-- artifacts
-- caches
-- enabled workflows
-
-## Can I use this for public and private repositories?
-
-Yes, as long as the authenticated account and token have the required repository and workflow permissions.
-
 ## Is this reversible?
 
-Not generally. Deleting workflow runs, artifacts, and caches should be treated as destructive. Review the target carefully before running the command.
+Not generally. Workflow runs, artifacts, caches, and workflow configuration changes should be treated as destructive.
+
+## Does the tool store my GitHub token?
+
+No. It relies on GitHub CLI authentication and stores only the last host, account, and repo for convenience.

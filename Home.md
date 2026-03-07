@@ -1,101 +1,66 @@
-# GH-Workflow-Clean
+# GitHub (Action) Clean-UP Tool
 
-`gh-actions-cleanup` is a terminal-first macOS cleanup tool with two delivery modes:
+Professional GitHub Actions cleanup software for macOS.
 
-- a native macOS GUI app
-- the original CLI engine
+Provided by Wayne Tech Lab LLC  
+[www.WayneTechLab.com](https://www.WayneTechLab.com)
 
-Current release: `0.0.9`
+Repository slug: `GH-Workflow-Clean`  
+Current release: `0.1.0`
 
-## What It Does
+## Warning
 
-- checks GitHub CLI authentication status first
-- lets you choose the GitHub host and authenticated account to use
-- lets you choose the target repository or paste a full GitHub repo URL
-- disables GitHub Actions workflows
-- deletes workflow runs
-- deletes Actions artifacts
-- deletes Actions caches
-- remembers the last host, account, and repo you used without storing any tokens or secrets
-- keeps the CLI as the source of truth, with the native GUI running the CLI under the hood
+This is a deletion tool. Use at your own risk.
 
-## Quick Links
+This product can permanently delete workflow runs, artifacts, caches, and workflow configurations. Review the target host, account, repository, and cleanup scope before execution.
 
-- [Installation and Usage](Installation-and-Usage)
-- [Command Reference](Command-Reference)
-- [Safety and License](Safety-and-License)
-- [FAQ](FAQ)
-
-## Quick Start
+## Public Install
 
 From any Mac:
 
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/WayneTechLab/GH-Workflow-Clean/main/install.sh)"
+```
+
+Then:
+
+```bash
 gh auth login -h github.com
 gh-actions-cleanup
 ```
 
-Installer behavior:
-
-- the bootstrap installer resolves the latest tagged release before downloading
-- the CLI installs everywhere GitHub CLI is available
-- the native GUI app is built automatically when the local Mac has a Swift toolchain
-- if Swift is missing, the installer falls back to CLI-only and tells you how to add the GUI later
-- when possible, the native app installs into `/Applications`; otherwise it falls back to `~/Applications`
-- older app and CLI copies are removed first so upgrades are clean
-
-Full cleanup:
+Or open the native app:
 
 ```bash
-gh-actions-cleanup --repo OWNER/REPO --all --yes
+open "/Applications/GitHub (Action) Clean-UP Tool.app"
 ```
 
-Safe preview first:
+## What It Does
 
-```bash
-gh-actions-cleanup --repo OWNER/REPO --all --dry-run --yes
-```
+- checks GitHub CLI authentication status first
+- lets the user choose a GitHub host and authenticated account
+- accepts `OWNER/REPO`, `HOST/OWNER/REPO`, or full GitHub repo URLs
+- loads repository lists in the GUI with checkmarks and select-all
+- disables workflows
+- deletes workflow runs
+- deletes artifacts
+- deletes caches
+- keeps the CLI as the cleanup engine under the native GUI
+- stores only the last host, account, and repo, without storing tokens
 
-Target one leftover run series:
+## Native App Notes
 
-```bash
-gh-actions-cleanup --repo OWNER/REPO --delete-runs --run-filter "Sync Google Analytics Data" --yes
-```
+- native SwiftUI macOS app
+- responsive single-shell layout
+- ultrawide and 4K aware launch sizing
+- compact layout support for smaller windows
+- every-launch warning and Terms of Service acceptance screen
+- safety arm switch before destructive cleanup
 
-Target one exact run:
+## Links
 
-```bash
-gh-actions-cleanup --repo OWNER/REPO --run "https://github.com/OWNER/REPO/actions/runs/21023858697/workflow" --yes
-```
-
-App launch:
-
-- open `GH Workflow Clean.app` from Finder, Spotlight, or Launchpad
-- the native app opens a real macOS window
-- the GUI runs the bundled CLI in the background and streams output into a readable high-contrast log panel
-- the GUI includes buttons to open GitHub login or the raw CLI flow in Terminal when needed
-- the GUI now uses a responsive single-shell layout that expands for ultrawide screens and reflows all the way down to compact single-column windows, with smart launch sizing for large displays, a clear logged-in banner, logout action, repository browser with select-all, and a safety arm switch before cleanup can run
-
-## Notes
-
-- Users must authenticate first with `gh auth login -h <host>`.
-- The CLI uses the selected active GitHub account on the selected host.
-- The GUI uses the same `gh` login state and the same bundled CLI engine.
-- If multiple accounts are authenticated on one host, it can switch using `gh auth switch` and restore the prior active account when the session ends.
-- The tool does not embed, print, or save GitHub tokens.
-- The token in use needs repository and workflow access to delete Actions resources.
-- You can target one exact workflow run by numeric ID or GitHub run URL.
-- If the active token is invalid or the GitHub API core rate limit is exhausted, the CLI stops before cleanup and shows the next command to run.
-- The tool stores only the last host, account, and repo in `~/Library/Application Support/GH Workflow Clean/last-session.env`.
-- `--dry-run` is the safest way to confirm intended changes before deleting anything.
-- The native GUI app currently targets macOS 12 or newer.
-
-## Official Links
-
-- Wayne Tech Lab LLC: [WayneTechLab.com](https://WayneTechLab.com)
-- Public portfolio: [Networks.CHAT](https://Networks.CHAT)
-
-## Creator Note
-
-Built by Lucas / SatoshiUNO.
+- [Installation and Usage](Installation-and-Usage)
+- [Command Reference](Command-Reference)
+- [Safety and License](Safety-and-License)
+- [Terms of Service](Terms-of-Service)
+- [FAQ](FAQ)
