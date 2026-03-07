@@ -88,7 +88,8 @@ The GUI also gives you:
 - a single-screen native control panel
 - a host picker and account picker
 - a clear GitHub token status banner
-- a repo/URL field
+- a repository browser with owner/org loading, search, checkmarks, and select-all
+- a manual repo/URL fallback field
 - toggles for full cleanup, runs, workflows, artifacts, caches, and dry-run
 - a logout button for the selected GitHub account
 - a safety arm switch that must be enabled before cleanup runs
