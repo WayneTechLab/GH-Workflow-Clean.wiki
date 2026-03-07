@@ -27,3 +27,7 @@ Not generally. Workflow runs, artifacts, caches, and workflow configuration chan
 ## Does the tool store my GitHub token?
 
 No. It relies on GitHub CLI authentication and stores only the last host, account, and repo for convenience.
+
+## Does the app protect against accidental token display in logs?
+
+Yes. The native app now redacts common token and key patterns before writing streamed output into the GUI log panel.

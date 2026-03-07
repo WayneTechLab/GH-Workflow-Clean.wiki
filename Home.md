@@ -6,7 +6,7 @@ Provided by Wayne Tech Lab LLC
 [www.WayneTechLab.com](https://www.WayneTechLab.com)
 
 Repository slug: `GH-Workflow-Clean`  
-Current release: `0.1.0`
+Current release: `0.1.1`
 
 ## Warning
 
@@ -47,6 +47,7 @@ open "/Applications/GitHub (Action) Clean-UP Tool.app"
 - deletes caches
 - keeps the CLI as the cleanup engine under the native GUI
 - stores only the last host, account, and repo, without storing tokens
+- redacts common token and key patterns from the native app log panel
 
 ## Native App Notes
 

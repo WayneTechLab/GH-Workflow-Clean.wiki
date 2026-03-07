@@ -27,6 +27,15 @@ Core terms include:
 - use only where you are authorized to make changes
 - accept responsibility for data loss and operational impact
 
+## Secret Handling
+
+Review summary for `0.1.1`:
+
+- no hardcoded GitHub tokens or API keys were found in tracked files
+- no matching token or private key patterns were found in git history
+- the product stores only the last host, account, and repo for convenience
+- the native app redacts common token and key patterns from the live log panel
+
 ## Warranty Disclaimer
 
 This software is provided as-is, without warranties or guarantees of any kind, express or implied.

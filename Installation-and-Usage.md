@@ -43,6 +43,7 @@ Installer behavior:
 - installs the app into `/Applications` when writable, otherwise `~/Applications`
 - bundles the current version and Terms of Service into the app
 - uses the existing `gh` keychain session instead of storing tokens
+- redacts common token and key patterns from the native app log panel
 
 ## CLI Use
 
