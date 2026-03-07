@@ -14,6 +14,8 @@
   Disables all workflows in the target repository.
 - `--delete-runs`
   Deletes workflow runs in the target repository.
+- `--run TARGET`
+  Deletes one specific workflow run by numeric ID or GitHub run URL.
 - `--run-filter TEXT`
   Deletes only workflow runs whose name, title, or path contains `TEXT`.
 - `--delete-artifacts`
@@ -61,6 +63,13 @@ Runs only:
 
 ```bash
 gh-actions-cleanup --repo OWNER/REPO --delete-runs --yes
+```
+
+One exact run:
+
+```bash
+gh-actions-cleanup --repo OWNER/REPO --run 21023858697 --yes
+gh-actions-cleanup --repo OWNER/REPO --run "https://github.com/OWNER/REPO/actions/runs/21023858697/workflow" --yes
 ```
 
 Runs only for one workflow series:

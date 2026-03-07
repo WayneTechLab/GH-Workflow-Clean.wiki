@@ -77,6 +77,13 @@ Delete workflow runs only:
 gh-actions-cleanup --repo OWNER/REPO --delete-runs --yes
 ```
 
+Delete one exact run by ID or URL:
+
+```bash
+gh-actions-cleanup --repo OWNER/REPO --run 21023858697 --yes
+gh-actions-cleanup --repo OWNER/REPO --run "https://github.com/OWNER/REPO/actions/runs/21023858697/workflow" --yes
+```
+
 Delete only one run series:
 
 ```bash
@@ -100,6 +107,8 @@ gh-actions-cleanup --repo OWNER/REPO --delete-caches --yes
 - The command uses the selected active GitHub account on the selected host.
 - If multiple accounts are authenticated on one host, the CLI can switch with `gh auth switch`.
 - The token in use needs repository and workflow access to delete Actions resources.
+- You can target one exact workflow run by numeric ID or GitHub run URL.
 - If the active token is invalid or the GitHub API core rate limit is exhausted, the CLI stops early and tells you what to fix before cleanup starts.
+- If local `gh auth status` looks stale but live GitHub API access still works, the CLI warns and continues.
 - `--dry-run` is the safest way to verify intended changes before deleting Actions data.
 - The macOS app uses Terminal for the interactive session and may ask for automation permission the first time it launches.
