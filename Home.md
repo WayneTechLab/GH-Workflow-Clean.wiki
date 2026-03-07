@@ -5,7 +5,7 @@
 - a native macOS GUI app
 - the original CLI engine
 
-Current release: `0.0.3`
+Current release: `0.0.4`
 
 ## What It Does
 
@@ -73,6 +73,7 @@ App launch:
 - the native app opens a real macOS window
 - the GUI runs the bundled CLI in the background and streams output into a log panel
 - the GUI includes buttons to open GitHub login or the raw CLI flow in Terminal when needed
+- the GUI shows a clear logged-in banner, a logout action, and a safety arm switch before cleanup can run
 
 ## Notes
 
