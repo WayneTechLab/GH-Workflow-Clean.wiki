@@ -25,7 +25,7 @@ gh-actions-cleanup
 Or open the native app:
 
 ```bash
-open "/Applications/GitHub (Action) Clean-UP Tool.app"
+open "/Applications/GH Workflow Clean.app"
 ```
 
 ## Local Install From Source
@@ -41,7 +41,9 @@ Installer behavior:
 - removes older app bundles before reinstalling
 - installs the CLI into a writable macOS bin directory
 - installs the app into `/Applications` when writable, otherwise `~/Applications`
+- builds the native Finder/Dock icon from the shipped `AppIcon.appiconset`
 - bundles the current version and Terms of Service into the app
+- bundles help files, security notes, brand docs, and project info into the app
 - uses the existing `gh` keychain session instead of storing tokens
 - redacts common token and key patterns from the native app log panel
 
@@ -77,3 +79,4 @@ The native app includes:
 - live output console
 - safety arm switch before destructive actions run
 - an every-launch warning and Terms of Service acceptance screen
+- built-in help actions for terms, security notes, brand docs, and project info

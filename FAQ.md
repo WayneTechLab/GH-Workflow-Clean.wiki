@@ -31,3 +31,7 @@ No. It relies on GitHub CLI authentication and stores only the last host, accoun
 ## Does the app protect against accidental token display in logs?
 
 Yes. The native app now redacts common token and key patterns before writing streamed output into the GUI log panel.
+
+## Does the app include built-in help files?
+
+Yes. The native app bundles help, security notes, terms, project info, and brand documentation directly inside the app package.

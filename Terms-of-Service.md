@@ -1,6 +1,6 @@
 # Terms of Service
 
-GitHub (Action) Clean-UP Tool is provided by Wayne Tech Lab LLC.
+GH Workflow Clean is provided by Wayne Tech Lab LLC.
 
 [www.WayneTechLab.com](https://www.WayneTechLab.com)
 

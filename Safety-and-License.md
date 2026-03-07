@@ -4,7 +4,7 @@
 
 This is a deletion tool. Use at your own risk.
 
-GitHub (Action) Clean-UP Tool can permanently delete:
+GH Workflow Clean can permanently delete:
 
 - workflow runs
 - artifacts
@@ -29,7 +29,7 @@ Core terms include:
 
 ## Secret Handling
 
-Review summary for `0.1.1`:
+Review summary for `0.2.0`:
 
 - no hardcoded GitHub tokens or API keys were found in tracked files
 - no matching token or private key patterns were found in git history

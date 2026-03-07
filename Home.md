@@ -1,4 +1,12 @@
-# GitHub (Action) Clean-UP Tool
+<p align="center">
+  <img src="https://raw.githubusercontent.com/WayneTechLab/GH-Workflow-Clean/main/assets/logos/logo-horizontal-lockup.png" alt="GH Workflow Clean" width="560">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/WayneTechLab/GH-Workflow-Clean/main/assets/social/social-banner-2400x900.png" alt="GH Workflow Clean banner" width="960">
+</p>
+
+# GH Workflow Clean
 
 Professional GitHub Actions cleanup software for macOS.
 
@@ -6,7 +14,7 @@ Provided by Wayne Tech Lab LLC
 [www.WayneTechLab.com](https://www.WayneTechLab.com)
 
 Repository slug: `GH-Workflow-Clean`  
-Current release: `0.1.1`
+Current release: `0.2.0`
 
 ## Warning
 
@@ -32,7 +40,7 @@ gh-actions-cleanup
 Or open the native app:
 
 ```bash
-open "/Applications/GitHub (Action) Clean-UP Tool.app"
+open "/Applications/GH Workflow Clean.app"
 ```
 
 ## What It Does
@@ -57,6 +65,7 @@ open "/Applications/GitHub (Action) Clean-UP Tool.app"
 - compact layout support for smaller windows
 - every-launch warning and Terms of Service acceptance screen
 - safety arm switch before destructive cleanup
+- bundled help, security, and project info files inside the app
 
 ## Links
 

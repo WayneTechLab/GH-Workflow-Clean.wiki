@@ -51,7 +51,7 @@ One-line install:
 
 Native GUI app:
 
-- open `GitHub (Action) Clean-UP Tool.app`
+- open `GH Workflow Clean.app`
 - configure host, account, repo/URL, and cleanup actions in the window
 - run the same bundled CLI engine from the GUI
 

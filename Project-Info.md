@@ -1,8 +1,12 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/WayneTechLab/GH-Workflow-Clean/main/assets/logos/logo-horizontal-lockup.png" alt="GH Workflow Clean" width="520">
+</p>
+
 # Project Info
 
 ## Product
 
-GitHub (Action) Clean-UP Tool
+GH Workflow Clean
 
 Professional GitHub Actions cleanup software for macOS.
 
@@ -14,7 +18,7 @@ Provided by Wayne Tech Lab LLC
 - Repo name: `GH-Workflow-Clean`
 - Repo URL: [https://github.com/WayneTechLab/GH-Workflow-Clean](https://github.com/WayneTechLab/GH-Workflow-Clean)
 - Wiki URL: [https://github.com/WayneTechLab/GH-Workflow-Clean/wiki](https://github.com/WayneTechLab/GH-Workflow-Clean/wiki)
-- Latest release: `0.1.1`
+- Latest release: `0.2.0`
 
 ## Public Install
 
@@ -25,20 +29,20 @@ Provided by Wayne Tech Lab LLC
 ## Primary Interfaces
 
 - CLI command: `gh-actions-cleanup`
-- Native app: `GitHub (Action) Clean-UP Tool.app`
+- Native app: `GH Workflow Clean.app`
 
 ## Native App Location
 
 Preferred install path:
 
 ```bash
-/Applications/GitHub (Action) Clean-UP Tool.app
+/Applications/GH Workflow Clean.app
 ```
 
 Fallback path when `/Applications` is not writable:
 
 ```bash
-~/Applications/GitHub (Action) Clean-UP Tool.app
+~/Applications/GH Workflow Clean.app
 ```
 
 ## Core Capabilities
@@ -52,6 +56,7 @@ Fallback path when `/Applications` is not writable:
 - cache deletion
 - dry-run preview mode
 - native SwiftUI macOS GUI backed by the CLI engine
+- bundled brand artwork and help files inside the app
 
 ## Documentation
 

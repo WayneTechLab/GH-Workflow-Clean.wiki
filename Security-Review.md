@@ -2,7 +2,7 @@
 
 ## Review Scope
 
-Security review completed for release `0.1.1`.
+Security review completed for release `0.2.0`.
 
 Reviewed areas:
 
@@ -31,19 +31,20 @@ The product stores only convenience session data:
 Current path:
 
 ```bash
-~/Library/Application Support/GitHub Action Clean-Up Tool/last-session.env
+~/Library/Application Support/GH Workflow Clean/last-session.env
 ```
 
 Legacy compatibility path:
 
 ```bash
-~/Library/Application Support/GH Workflow Clean/last-session.env
+~/Library/Application Support/GitHub Action Clean-Up Tool/last-session.env
 ```
 
-## Hardening Added In 0.1.1
+## Hardening Added In 0.2.0
 
 - the native app redacts common token and key patterns from the live log panel before display
-- repo and release docs were updated to reflect the review outcome
+- repo, wiki, and release docs were updated to reflect the review outcome
+- the native app now bundles help files, production metadata, and brand references
 - security notes were documented for users and maintainers
 
 ## Residual Risk
