@@ -79,13 +79,14 @@ The guided flow can prompt for:
 
 The GUI also gives you:
 
+- a single-screen native control panel
 - a host picker and account picker
 - a clear GitHub token status banner
 - a repo/URL field
 - toggles for full cleanup, runs, workflows, artifacts, caches, and dry-run
 - a logout button for the selected GitHub account
 - a safety arm switch that must be enabled before cleanup runs
-- a live output panel backed by the bundled CLI
+- a readable high-contrast live output panel backed by the bundled CLI
 
 ## Common Commands
 

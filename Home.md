@@ -5,7 +5,7 @@
 - a native macOS GUI app
 - the original CLI engine
 
-Current release: `0.0.4`
+Current release: `0.0.5`
 
 ## What It Does
 
@@ -71,9 +71,9 @@ App launch:
 
 - open `GH Workflow Clean.app` from Finder, Spotlight, or Launchpad
 - the native app opens a real macOS window
-- the GUI runs the bundled CLI in the background and streams output into a log panel
+- the GUI runs the bundled CLI in the background and streams output into a readable high-contrast log panel
 - the GUI includes buttons to open GitHub login or the raw CLI flow in Terminal when needed
-- the GUI shows a clear logged-in banner, a logout action, and a safety arm switch before cleanup can run
+- the GUI now uses a single-screen high-contrast panel layout with a clear logged-in banner, logout action, and safety arm switch before cleanup can run
 
 ## Notes
 
