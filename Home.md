@@ -5,7 +5,7 @@
 - a native macOS GUI app
 - the original CLI engine
 
-Current release: `0.0.8`
+Current release: `0.0.9`
 
 ## What It Does
 
@@ -75,7 +75,7 @@ App launch:
 - the native app opens a real macOS window
 - the GUI runs the bundled CLI in the background and streams output into a readable high-contrast log panel
 - the GUI includes buttons to open GitHub login or the raw CLI flow in Terminal when needed
-- the GUI now uses a responsive single-shell layout that reflows as the window resizes, with a clear logged-in banner, logout action, repository browser with select-all, and safety arm switch before cleanup can run
+- the GUI now uses a responsive single-shell layout that expands for ultrawide screens and reflows all the way down to compact single-column windows, with smart launch sizing for large displays, a clear logged-in banner, logout action, repository browser with select-all, and a safety arm switch before cleanup can run
 
 ## Notes
 

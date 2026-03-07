@@ -85,7 +85,8 @@ The guided flow can prompt for:
 
 The GUI also gives you:
 
-- a single-shell native control panel that reflows from 3-column to 2-column to 1-column as the window changes
+- a single-shell native control panel that expands into ultrawide layouts and reflows from 4-column to 3-column to 2-column to 1-column as the window changes
+- smart launch sizing so the native window opens wider on ultrawide and 4K displays while staying compact on smaller screens
 - a host picker and account picker
 - a clear GitHub token status banner
 - a repository browser with owner/org loading, search, checkmarks, and select-all
@@ -95,6 +96,7 @@ The GUI also gives you:
 - a safety arm switch that must be enabled before cleanup runs
 - a readable high-contrast live output panel backed by the bundled CLI
 - vertical dashboard scrolling so controls do not run off screen on smaller window sizes
+- smaller native window snap points so the compact layout can activate on tighter displays
 
 ## Common Commands
 
